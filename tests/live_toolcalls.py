@@ -3,8 +3,8 @@
 Restart ComfyUI first: custom-node code is imported once at startup, so a fix
 on disk does nothing until the process is restarted.
 
-    python tests/live_toolcalls.py                       # qwen3.6-35b-a3b
-    python tests/live_toolcalls.py --model qwen3.5-9b
+    python tests/live_toolcalls.py                       # my-model
+    python tests/live_toolcalls.py --model my-model
     python tests/live_toolcalls.py --url http://127.0.0.1:8188
 
 Exit code 0 means the endpoint returned structured tool calls for both the
@@ -102,7 +102,7 @@ def report_stream(events):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://127.0.0.1:8188")
-    parser.add_argument("--model", default="qwen3.6-35b-a3b")
+    parser.add_argument("--model", default="my-model")
     args = parser.parse_args()
 
     print(f"blocking completion via {args.url} ({args.model})")

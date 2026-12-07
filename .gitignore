@@ -14,5 +14,10 @@ api_sessions/
 # local backups of the above - never history
 *.bak
 *.bak-*
+
+# planning documents / working notes (local only)
+docs/
+*_PLAN.md
+BASALT_INTEGRATION_PLAN.md
 # raw replies captured when LLAMA_CPP_TOOLCALLS_DEBUG=1 is set
 llama_cpp_toolcalls_debug.jsonl

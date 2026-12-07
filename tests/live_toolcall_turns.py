@@ -4,8 +4,8 @@ This is the path that would fail even with call parsing in place, because the
 Qwen chat template iterates ``function.arguments`` as a mapping while OpenAI
 puts a JSON string on the wire.
 
-    python tests/live_toolcall_turns.py                 # qwen3.6-35b-a3b
-    python tests/live_toolcall_turns.py --model gemma4-12b
+    python tests/live_toolcall_turns.py                 # my-model
+    python tests/live_toolcall_turns.py --model my-model
 """
 
 import argparse
@@ -43,7 +43,7 @@ def post(base, payload, timeout=900):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://127.0.0.1:8188")
-    parser.add_argument("--model", default="qwen3.6-35b-a3b")
+    parser.add_argument("--model", default="my-model")
     args = parser.parse_args()
 
     base = {"model": args.model, "tools": TOOLS, "max_tokens": 2048, "temperature": 0.0}

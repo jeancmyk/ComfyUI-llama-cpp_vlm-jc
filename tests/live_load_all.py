@@ -7,7 +7,7 @@ For each entry:
     during tokenisation, so no prefill happens).
 
     python tests/live_load_all.py
-    python tests/live_load_all.py --only dark-nexus-27b
+    python tests/live_load_all.py --only my-model
 """
 
 import argparse

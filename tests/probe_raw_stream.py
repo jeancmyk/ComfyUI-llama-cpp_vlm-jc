@@ -62,7 +62,7 @@ def dump(label, result):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--url", default="http://127.0.0.1:8188")
-    parser.add_argument("--model", default="qwen3.6-35b-a3b")
+    parser.add_argument("--model", default="my-model")
     parser.add_argument("--padding", type=int, default=20000)
     args = parser.parse_args()
 

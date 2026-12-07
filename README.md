@@ -301,7 +301,7 @@ client can come back to a conversation days later:
 
 ```bash
 curl http://127.0.0.1:8188/v1/chat/completions -H 'Content-Type: application/json' -d '{
-  "model": "qwen3-vl-8b",
+  "model": "my-model",
   "session_id": "my-chat",
   "messages": [{"role": "user", "content": "Describe this image"},
                {"role": "user", "content": [{"type": "image_url",

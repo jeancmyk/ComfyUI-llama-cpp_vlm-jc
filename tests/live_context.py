@@ -3,8 +3,8 @@
 Compares what ``/v1/models`` claims against the window llama.cpp reports when a
 prompt overruns it - the only number a client is ever going to hit.
 
-    python tests/live_context.py                        # qwen3.6-35b-a3b
-    python tests/live_context.py --model qwen3.5-9b
+    python tests/live_context.py                        # my-model
+    python tests/live_context.py --model my-model
 
 Exit code 0 means the advertised context is the served context. This is worth
 re-running after a restart, and after changing n_ctx, KV cache types or
@@ -71,7 +71,7 @@ def served_context(model):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--model", default="qwen3.6-35b-a3b")
+    parser.add_argument("--model", default="my-model")
     args = parser.parse_args()
     model = args.model
 
